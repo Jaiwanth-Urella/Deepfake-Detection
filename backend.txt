@@ -1,0 +1,15 @@
+backend
+cd backend
+venv\Scripts\Activate.ps1   
+python app.py
+
+
+
+frontend
+npm run dev
+
+cd visual-workshop-studio-main
+npm run dev
+
+
+net start MongoDB
