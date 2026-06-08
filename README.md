@@ -1,2 +1,2 @@
 # Deepfake-Detection
-Detects deepfake videos using Python
+Detects deepfake images using Python
